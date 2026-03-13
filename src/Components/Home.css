@@ -1,0 +1,32 @@
+.products{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;  
+}
+
+.product{
+    border-radius: 30px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 6px 9px black;
+    margin: 20px;
+    border: 2px solid black;
+    
+}
+
+.btn{
+    background-color: orange;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.product:hover{
+    background-color: rgb(236, 195, 117);
+    color: white;
+    /* transform: scale(1.1); */
+    transition: 0.3s;
+}
